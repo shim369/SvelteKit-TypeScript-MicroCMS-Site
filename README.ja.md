@@ -7,6 +7,16 @@
 
 ページ全体は「山登り」をテーマにしています。ふもと（Hero）からスクロールで山頂（Contact）まで登っていき、画面の横の標高計がいまどこにいるかを示します。
 
+**公開サイト:** <https://sveltebase-phi.vercel.app>
+
+![Svelte Base のトップページ](./docs/images/desktop-hero.webp)
+
+## スクリーンショット
+
+| Skills | Blog | モバイル |
+| --- | --- | --- |
+| <img src="./docs/images/desktop-skills.webp" alt="Skills" width="360"> | <img src="./docs/images/desktop-blog.webp" alt="Blog" width="360"> | <img src="./docs/images/mobile-hero.webp" alt="モバイル" width="104"> |
+
 ## 主な機能
 
 - **ブログの静的生成** – トップページと各記事ページを、ビルド時に microCMS から生成

@@ -7,6 +7,16 @@ Articles are fetched from microCMS at build time and prerendered as static HTML,
 
 The page is designed as a mountain climb: you start at the foot (Hero) and scroll up to the summit (Contact), with an altimeter on the side showing where you are.
 
+**Live site:** <https://sveltebase-phi.vercel.app>
+
+![Svelte Base top page](./docs/images/desktop-hero.webp)
+
+## Screenshots
+
+| Skills | Blog | Mobile |
+| --- | --- | --- |
+| <img src="./docs/images/desktop-skills.webp" alt="Skills" width="360"> | <img src="./docs/images/desktop-blog.webp" alt="Blog" width="360"> | <img src="./docs/images/mobile-hero.webp" alt="Mobile" width="104"> |
+
 ## Features
 
 - **Prerendered blog** – the top page and every article page are generated at build time from microCMS
